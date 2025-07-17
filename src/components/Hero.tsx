@@ -72,10 +72,7 @@ const Hero = () => {
           </div>
           
           <h1 className="text-4xl md:text-6xl font-bold text-foreground mb-8 leading-tight animate-slide-in-top" style={{ lineHeight: '1.2' }}>
-            Transformamos Tu Negocio con{' '}
-            <span className="block bg-gradient-to-r from-cyan-400 via-violet-500 to-emerald-400 bg-clip-text text-transparent text-glow">
-              Inteligencia Artificial
-            </span>
+            Transformamos Tu Negocio con{' '} <div className="block bg-gradient-to-r from-cyan-400 via-violet-500 to-emerald-400 bg-clip-text text-transparent text-glow"><b>Inteligencia Artificial</b> </div>
           </h1>
           
 <p
