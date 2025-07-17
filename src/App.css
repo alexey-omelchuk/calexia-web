@@ -1,0 +1,108 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+
+.n8n-chat-window-floating-button {
+  display: none !important;
+}
+
+#n8n-chat-container {
+  border-radius: 16px !important; /* Bordes completamente redondeados */
+  background-color: #1a202c !important; /* Fondo oscuro */
+  color: #f7fafc !important; /* Texto claro */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important; /* Sombra sutil */
+}
+
+/* Botón toggle n8n chat con estilo personalizado */
+button[class*="toggle"] {
+  width: 56px !important;
+  height: 56px !important;
+  border-radius: 9999px !important; /* Botón redondo */
+  background: linear-gradient(to right, #06b6d4, #8b5cf6) !important; /* cyan a violeta */
+  box-shadow: 0 0 10px 1px rgba(56, 189, 248, 0.7) !important;
+  border: none !important;
+  bottom: 1rem !important;
+  right: 1rem !important;
+  position: fixed !important;
+  z-index: 9999 !important;
+  cursor: pointer;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease, background 0.3s ease !important;
+}
+
+/* Icono dentro del botón */
+button[class*="toggle"] svg {
+  width: 24px !important;
+  height: 24px !important;
+  stroke: white !important;
+  stroke-width: 1.5 !important;
+  fill: none !important;
+}
+
+/* Hover y foco: ligero escalado y cambio de color */
+button[class*="toggle"]:hover,
+button[class*="toggle"]:focus {
+  transform: scale(1.1) !important;
+  background: linear-gradient(to right, #0891b2, #7c3aed) !important;
+  outline: none !important;
+}
+
+
+
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+}
+
+@keyframes slide-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-in-up {
+  animation: slide-in-up 1s ease-out;
+}
+

@@ -1,0 +1,140 @@
+{
+  "brand": "CALEXIA",
+  "location": "Valencia, España",
+  "contactEmail": "info@calexia.es",
+  "navigation": [
+    "Inicio",
+    "Soluciones",
+    "Nuestro Proceso",
+    "Qué Nos Hace Diferentes",
+    "Sobre Nosotros",
+    "Contacto"
+  ],
+  "cta": {
+    "primary": "Agendar Ya",
+    "secondary": "Empieza ya",
+    "form": {
+      "title": "¿Tienes una duda rápida o algo no te queda claro?",
+      "fields": ["Tu nombre", "Correo electrónico", "Nombre de tu empresa", "Cuéntanos sobre tu proyecto..."],
+      "button": "Enviar Mensaje"
+    }
+  },
+  "hero": {
+    "headline": "Potencia tu negocio con IA",
+    "subheadline": "Transformamos tu negocio con Inteligencia Artificial",
+    "description": "Deja de perder tiempo en lo que una máquina puede hacer mejor, más rápido y sin errores. Automatiza y delega tareas repetitivas con soluciones IA hechas a medida para escalar, ahorrar tiempo y obtener mejores resultados sin saber de tecnología.",
+    "benefits": [
+      "Ahorra horas desde el día 1",
+      "Escala tu negocio sin contratar más personal",
+      "100% personalizado, sin barreras técnicas"
+    ]
+  },
+  "features": [
+    {
+      "title": "Comunicación que responde sola",
+      "description": [
+        "Conectamos WhatsApp, Slack, email y formularios con tus sistemas internos (CRM, ERP, bases de datos, calendarios, etc.).",
+        "Tu asistente con IA gestiona los mensajes de forma automática: responde preguntas frecuentes, agenda citas, actualiza datos y más.",
+        "Tus clientes reciben atención inmediata y tu equipo se libera del trabajo repetitivo para centrarse en lo que realmente importa."
+      ]
+    },
+    {
+      "title": "Sitios web que hacen más que verse bien",
+      "description": [
+        "Diseñamos webs que no solo impactan visualmente, sino que también generan resultados.",
+        "Son rápidas, seguras, optimizadas para SEO y preparadas para posicionarte tanto en Google como en asistentes de IA como ChatGPT, Perplexity o Copilot.",
+        "Incluyen formularios inteligentes, chats integrados y funciones que convierten cada visita en una oportunidad."
+      ]
+    },
+    {
+      "title": "Procesos sin cuellos de botella",
+      "description": [
+        "Convertimos tareas repetitivas en flujos automáticos: validaciones, asignación de tareas, informes, seguimientos, etc.",
+        "Procesamos datos entrantes como currículums, organizando y estructurando la información automáticamente.",
+        "Más agilidad, menos errores y mejor rendimiento sin necesidad de ampliar tu equipo."
+      ]
+    },
+    {
+      "title": "Asistentes de voz que realmente entienden y actúan",
+      "description": [
+        "Creamos asistentes por voz que atienden, entienden y ejecutan en lenguaje natural.",
+        "Reciben llamadas, consultan bases de datos, agendan reservas y actualizan tus sistemas en tiempo real.",
+        "Funcionan como una extensión de tu equipo, con total profesionalismo."
+      ]
+    },
+    {
+      "title": "Redes Sociales y Avatares con IA",
+      "description": [
+        "Gestionamos tu presencia en Instagram, TikTok, Facebook, LinkedIn y más, sin que tengas que estar pendiente.",
+        "La IA crea contenido adaptado y responde a interacciones con naturalidad.",
+        "Incluimos avatares digitales hiperrealistas que gesticulan, hablan y representan tu marca de forma profesional."
+      ]
+    }
+  ],
+  "proceso": {
+    "title": "Cómo llevamos tu proyecto de Idea a Realidad",
+    "steps": [
+      {
+        "title": "1. Te escuchamos primero",
+        "text": "Analizamos tu negocio y detectamos oportunidades reales de automatización antes de hablar contigo, para aprovechar al máximo la reunión."
+      },
+      {
+        "title": "2. Si la IA no es la solución, te lo diremos",
+        "text": "Transparencia total. Solo implementamos lo que aporta valor real a tu negocio."
+      },
+      {
+        "title": "3. Te presentamos una propuesta a medida",
+        "text": "Plan detallado y personalizado con tiempos concretos y enfoque probado."
+      },
+      {
+        "title": "4. Infraestructura lista en la primera semana",
+        "text": "Montamos la base técnica para avanzar sin demoras desde el primer día."
+      },
+      {
+        "title": "5. Desarrollo, pruebas y ajustes reales",
+        "text": "Accedes en 1–2 semanas a versiones funcionales, testeadas y ajustadas contigo."
+      },
+      {
+        "title": "6. Seguimiento y evolución continua",
+        "text": "Recibes reportes, mejoras constantes y nuevas oportunidades de optimización."
+      }
+    ]
+  },
+  "diferenciales": {
+    "title": "¿Por qué CALEXIA destaca frente a la competencia?",
+    "reasons": [
+      {
+        "title": "Personalización real, no plantillas",
+        "text": "Cada solución se diseña desde cero para ti, sin sistemas genéricos ni fórmulas enlatadas."
+      },
+      {
+        "title": "La IA se adapta a ti",
+        "text": "Trabajamos sobre las herramientas que ya usas. Nada de reinventar tu operativa diaria."
+      },
+      {
+        "title": "Implementación rápida, sin sacrificar calidad",
+        "text": "Ves resultados reales en días. Nos movemos rápido, sin perder precisión."
+      },
+      {
+        "title": "Transparencia ante todo",
+        "text": "Sin palabras vacías ni tecnicismos innecesarios. Solo avances claros, medibles y reales."
+      }
+    ]
+  },
+  "about": {
+    "title": "¿Quién está detrás de CALEXIA?",
+    "text": "Somos un equipo experto en inteligencia artificial y automatización. Diseñamos soluciones que eliminan tareas repetitivas, optimizan procesos clave y permiten que los negocios crezcan sin límites técnicos. Nuestro enfoque es práctico, cercano y orientado a resultados. Acompañamos a nuestros clientes desde la idea hasta el impacto real, sin dejarles solos en ningún momento."
+  },
+  "footer": {
+    "address": "Valencia, España",
+    "email": "info@calexia.es",
+    "legal": [
+      "Acuerdo de procesamiento de datos",
+      "Aviso legal",
+      "Política de cookies",
+      "Política de privacidad",
+      "Términos y condiciones"
+    ],
+    "copyright": "© 2025 CalexIA. Todos los derechos reservados."
+  }
+}
