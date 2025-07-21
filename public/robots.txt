@@ -1,7 +1,17 @@
 User-agent: Googlebot
+Disallow: /dpa
+Disallow: /aviso-legal
+Disallow: /politica-de-cookies
+Disallow: /politica-de-privacidad
+Disallow: /terminos-y-condiciones
 Allow: /
 
 User-agent: Bingbot
+Disallow: /dpa
+Disallow: /aviso-legal
+Disallow: /politica-de-cookies
+Disallow: /politica-de-privacidad
+Disallow: /terminos-y-condiciones
 Allow: /
 
 User-agent: Twitterbot
@@ -11,6 +21,11 @@ User-agent: facebookexternalhit
 Allow: /
 
 User-agent: *
+Disallow: /dpa
+Disallow: /aviso-legal
+Disallow: /politica-de-cookies
+Disallow: /politica-de-privacidad
+Disallow: /terminos-y-condiciones
 Allow: /
 
 Sitemap: https://calexia.es/sitemap.xml
