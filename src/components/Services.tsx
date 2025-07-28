@@ -102,7 +102,9 @@ const Services = () => {
           {/* <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-5 sm:gap-18 lg:gap-24"> */}
             {/* <div className="max-w-[1600px] mx-auto px-12 sm:px-12 md:px-6 lg:px-2 xl:px-6"> */}
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 sm:gap-12 lg:gap-2 xl:gap-6">
+          {/* <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-8 sm:gap-12 lg:gap-2 xl:gap-6"> */}
+          <div className="grid grid-cols-1 sm:grid-cols-3 xxl:grid-cols-5 gap-8 sm:gap-12 xxl:gap-6">
+
 
             {services.map((service, index) => (
               <Card

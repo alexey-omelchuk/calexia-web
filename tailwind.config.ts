@@ -15,6 +15,7 @@ export default {
 			center: true,
 			padding: '2rem',
 			screens: {
+                // 'xxl': '1380px',
 				'2xl': '1400px'
 			}
 		},
@@ -83,6 +84,10 @@ export default {
 					400: 'hsl(var(--emerald-400))',
 				}
 			},
+            screens: {
+                xxl: '1400px',
+                // xxl: '1380px',
+            },
 			borderRadius: {
 				lg: 'var(--radius)',
 				md: 'calc(var(--radius) - 2px)',
