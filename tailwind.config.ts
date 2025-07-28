@@ -86,6 +86,10 @@ export default {
 			},
             screens: {
                 xxl: '1400px',
+                lg: '1080px',
+                // 'max-1500': {'max': '1840px'},
+                'min-1080-max-1500': {'raw': '(min-width: 1080px) and (max-width: 1840px)'},
+                 sm: '830px',
                 // xxl: '1380px',
             },
 			borderRadius: {

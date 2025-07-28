@@ -26,7 +26,7 @@ const Header = () => {
 
   return (
     <header className="fixed w-full bg-background/80 backdrop-blur-md z-50 border-b border-border/50">
-      <nav className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-16 ">
+      <nav className="max-w-[1600px] mx-auto px-4 sm:px-6 lg:px-16">
         <div className="flex items-center justify-between py-4">
           {/* IZQUIERDA: Logo */}
           <div className="flex items-center flex-shrink-0">
@@ -45,12 +45,12 @@ const Header = () => {
           </div>
 
           {/* CENTRO: Links (visible a partir de 1380px) */}
-          <div className="hidden xxl:flex flex-1 justify-center items-center gap-x-10">
+          <div className="hidden xxl:flex flex-1 justify-center items-center gap-x-12 min-w-0">
             {navigation.map((item) => (
               <a
                 key={item.name}
                 href={item.href}
-                className={`transition-colors duration-300 font-medium relative group ${
+                className={`transition-colors duration-300 font-medium relative group whitespace-nowrap ${
                   item.highlight
                     ? 'text-cyan-400 hover:text-cyan-300'
                     : 'text-foreground/70 hover:text-cyan-400'
@@ -63,28 +63,24 @@ const Header = () => {
           </div>
 
           {/* DERECHA: Botones y menú hamburguesa */}
-          <div className="flex items-center gap-x-3">
+          <div className="flex items-center gap-x-0">
             {/* Toggle modo oscuro */}
-                <ThemeToggle />
+            <ThemeToggle />
             {/* Botón Agendar (visible a partir de md) */}
             <a
               href="https://cal.com/calexia/30min"
               target="_blank"
               rel="noopener noreferrer"
-              className="ml-3 mr-3"
             >
-              <Button className="bg-gradient-to-r from-cyan-400 to-violet-500 hover:from-cyan-500 hover:to-violet-600 text-white border-0 hover:scale-105 transition-all duration-300">
+              <Button className="ml-3 bg-gradient-to-r from-cyan-400 to-violet-500 hover:from-cyan-500 hover:to-violet-600 text-white border-0 hover:scale-105 transition-all duration-300">
                 Agendar Ya
               </Button>
             </a>
 
-            
-            
-
             {/* Botón menú hamburguesa (visible por debajo de 1380px) */}
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="text-foreground hover:text-cyan-400 transition-colors xxl:hidden"
+              className="text-foreground hover:text-cyan-400 transition-colors xxl:hidden ml-6"
               aria-label="Abrir menú móvil"
             >
               {isOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
