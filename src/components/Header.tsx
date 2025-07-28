@@ -16,7 +16,7 @@ const Header = () => {
 
   const navigation = [
     { name: 'Inicio', href: '#hero' },
-    { name: 'Soluciones', href: '#services' },
+    { name: 'Soluciones', href: '#services', highlight: true},
     { name: 'Nuestro Proceso', href: '#how-we-work' },
     { name: 'Qué Nos Hace Diferentes', href: '#why-trust-us' },
     { name: 'Sobre Nosotros', href: '#behind' },
