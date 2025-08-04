@@ -272,7 +272,8 @@ const AIChat = ({ isOpen, onClose }: AIChatProps) => {
                   ref={inputRef}
                   value={inputValue}
                   onChange={(e) => setInputValue(e.target.value)}
-                  onKeyPress={handleKeyPress}
+                //   onKeyPress={handleKeyPress}
+                  onKeyDown={handleKeyPress}
                   placeholder="Escribe tu mensaje..."
                   className="flex-1 bg-slate-800 border-slate-600 text-white placeholder-gray-400 focus:border-cyan-400 focus:ring-2 focus:ring-cyan-400/20 rounded-xl h-full"
                   disabled={isTyping}
