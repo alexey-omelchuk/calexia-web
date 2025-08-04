@@ -33,7 +33,9 @@ const AIChat = ({ isOpen, onClose }: AIChatProps) => {
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  const N8N_WEBHOOK_URL = import.meta.env.VITE_N8N_WEBHOOK_URL ?? '';
+//   const N8N_WEBHOOK_URL = import.meta.env.VITE_N8N_WEBHOOK_URL ?? '';
+  const N8N_WEBHOOK_URL = "https://backend.calexia.es/api/chat";
+
 
   useEffect(() => {
     if (isOpen) {
