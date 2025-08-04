@@ -268,14 +268,6 @@ const AIChat = ({ isOpen, onClose }: AIChatProps) => {
 
             <div className="p-4 border-t border-slate-700">
               <div className="flex space-x-2">
-                <form
-                    onSubmit={(e) => {
-                        e.preventDefault();
-                        sendMessage();
-                    }}
-                    className="flex items-center mt-4"
-                    >
-                        
                 <Input
                   ref={inputRef}
                   value={inputValue}
@@ -293,9 +285,6 @@ const AIChat = ({ isOpen, onClose }: AIChatProps) => {
                 >
                   <Send className="h-5 w-5" />
                 </Button>
-
-                </form>
-
               </div>
             </div>
           </div>
