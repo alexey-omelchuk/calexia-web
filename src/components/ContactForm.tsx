@@ -101,7 +101,7 @@ const ContactForm = () => {
       */
 
       // Envío al servidor para que active workflow n8n
-    const N8N_WEBHOOK_FORM_URL = import.meta.env.N8N_WEBHOOK_FORM_URL ?? '';
+    const N8N_WEBHOOK_FORM_URL = import.meta.env.VITE_N8N_WEBHOOK_FORM_URL ?? '';
 
       fetch(N8N_WEBHOOK_FORM_URL, {
         method: 'POST',
