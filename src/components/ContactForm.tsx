@@ -101,7 +101,9 @@ const ContactForm = () => {
       */
 
       // Envío al servidor para que active workflow n8n
-      fetch('/api/form', {
+    const N8N_WEBHOOK_FORM_URL = "https://backend.calexia.es/api/form";
+
+      fetch(N8N_WEBHOOK_FORM_URL, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify(formData)
