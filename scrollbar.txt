@@ -1,3 +1,16 @@
+index.html:
+<div class="timeline-section">
+  <div class="timeline-marker"></div>
+  <div class="timeline-content">
+    <div class="timeline-year">2023</div>
+    <h3 class="timeline-title">The First Step</h3>
+    <p class="timeline-description">
+      2023 marked the beginning of my coding journey. From writing my first HTML tag to exploring CSS animations, this year was about learning, failing, and growing as a self-taught developer.
+    </p>
+  </div>
+</div>
+
+
 /* Base Style & Variables */
 :root {
   --bg-color: #0a0a0a;
