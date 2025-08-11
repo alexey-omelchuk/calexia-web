@@ -296,6 +296,159 @@ All colors MUST be HSL.
   );
 }
 
+.timeline-wrapper {
+  position: relative;
+  width: 100%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 5vh 2rem 20vh;
+}
+
+.timeline-line {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 6px;
+  height: 100%;
+  background-color: hsl(var(--border));
+  border-radius: 12px;
+}
+
+.timeline-line-progress {
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(to bottom, rgb(6, 181, 212), rgb(138, 92, 246));
+  transform-origin: top;
+  transition: transform 0.3s ease-out;
+  transform: scaleY(0);
+  box-shadow: 0 0 3px 2px rgba(6, 181, 212, 0.412);
+    border-radius: 12px;
+}
+
+.timeline-progress-dot {
+  position: absolute;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 18px;
+  height: 18px;
+  background: linear-gradient(135deg, #06b5d4, #8a5cf6);
+  border-radius: 50%;
+  box-shadow: 0 0 12px 6px rgba(6, 181, 212, 0.6);
+  transition: top 0.3s ease;
+  pointer-events: none;
+}
+
+
+
+/* Cada sección de la timeline */
+.timeline-section {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  justify-content: flex-start;
+  padding: 4rem 0;
+  min-height: 300px;
+}
+
+/* Alterna el contenido a la derecha para pasos pares */
+.timeline-section:nth-child(even) {
+  justify-content: flex-end;
+}
+
+/* Punto marcador */
+.timeline-marker {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 18px;
+  background-color: hsl(var(--background));
+  border: 2px solid hsl(var(--border));
+  border-radius: 50%;
+  z-index: 3;
+  transition: background-color 0.3s, border-color 0.3s, box-shadow 0.3s;
+}
+
+/* Punto activo o completado */
+.timeline-marker.active {
+  background-color: hsl(var(--primary));
+  border-color: hsl(var(--primary));
+  box-shadow: 0 0 15px 5px rgba(59, 130, 246, 0.5); /* glow cyan-400 */
+}
+
+/* Contenedor del contenido */
+.timeline-content {
+  width: calc(50% - 40px);
+  padding: 2rem;
+  background: rgba(20, 20, 20, 0.5); /* como --card con opacidad */
+  border-radius: 12px;
+  border: 1px solid rgba(213, 79, 231, 0.15); /* ligero borde con transparencia */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  position: relative;
+  opacity: 0;
+  transform: translateY(50px) scale(0.95);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+  color: hsl(var(--foreground));
+}
+
+/* Contenido activo visible */
+.timeline-content.active {
+  opacity: 1;
+  transform: translateY(0) scale(1);
+}
+
+/* Título del paso */
+.timeline-title {
+  font-size: clamp(1.5rem, 4vw, 1.75rem);
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: hsl(var(--primary));
+  line-height: 1.2;
+}
+
+/* Descripción */
+.timeline-description {
+  font-size: clamp(0.9rem, 1.5vw, 1rem);
+  line-height: 1.68;
+  font-weight: 300;
+  color: hsl(var(--foreground));
+}
+
+/* Responsive para móviles */
+@media (max-width: 768px) {
+  .timeline-wrapper {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  .timeline-line {
+    left: 20px;
+    transform: none;
+  }
+
+  .timeline-marker {
+    left: 20px;
+    transform: none;
+  }
+
+  .timeline-section,
+  .timeline-section:nth-child(even) {
+    justify-content: flex-start;
+    padding-left: 40px;
+  }
+
+  .timeline-content,
+  .timeline-section:nth-child(even) .timeline-content {
+    width: 100%;
+    text-align: left;
+  }
+}
+
+
 
 
 /* Animación sutil de brillo */

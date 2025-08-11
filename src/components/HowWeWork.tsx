@@ -1,9 +1,12 @@
-import { useState, useEffect } from 'react';
-import { CheckCircle, Ear, FileText, Rocket, Code, TrendingUp } from 'lucide-react';
+import { useState, useEffect, useRef  } from 'react';
+import { CheckCircle, Check, Ear, FileText, Rocket, Code, TrendingUp } from 'lucide-react';
+
 import LineaSeparadora from './LineaSeparadora';
 
 const HowWeWork = () => {
   const [activeStep, setActiveStep] = useState(0);
+    const [progress, setProgress] = useState(0);
+    const ticking = useRef(false);
 
   const steps = [
     {
@@ -51,29 +54,61 @@ const HowWeWork = () => {
     },
   ];
 
-  useEffect(() => {
-    const handleScroll = () => {
-      const section = document.getElementById('how-we-work');
-      if (section) {
-        const rect = section.getBoundingClientRect();
-        const sectionHeight = rect.height;
-        const scrollProgress = Math.max(
-          0,
-          Math.min(1, (window.innerHeight - rect.top) / (sectionHeight * 0.8))
-        );
-        const newActiveStep = Math.floor(scrollProgress * steps.length);
-        setActiveStep(Math.min(Math.max(0, newActiveStep), steps.length - 1));
-      }
-    };
+//   useEffect(() => {
+//     const handleScroll = () => {
+//       const section = document.getElementById('how-we-work');
+//       if (section) {
+//         const rect = section.getBoundingClientRect();
+//         const sectionHeight = rect.height;
+//         const scrollProgress = Math.max(
+//           0,
+//           Math.min(1, (window.innerHeight - rect.top) / (sectionHeight * 0.8))
+//         );
+//         const newActiveStep = Math.floor(scrollProgress * steps.length);
+//         setActiveStep(Math.min(Math.max(0, newActiveStep), steps.length - 1));
+//       }
+//     };
 
-    window.addEventListener('scroll', handleScroll);
-    handleScroll(); // Initial check
-    return () => window.removeEventListener('scroll', handleScroll);
-  }, [steps.length]);
+//     window.addEventListener('scroll', handleScroll);
+//     handleScroll(); // Initial check
+//     return () => window.removeEventListener('scroll', handleScroll);
+//   }, [steps.length]);
+useEffect(() => {
+  const handleScroll = () => {
+    const section = document.getElementById('how-we-work');
+    if (section) {
+      const rect = section.getBoundingClientRect();
+      const sectionHeight = rect.height;
+
+      // Punto vertical desde donde medir el progreso (más arriba que el centro)
+      const viewportReference = window.innerHeight * 0.4; // 25% desde arriba del viewport
+
+      // Calculamos el progreso relativo a ese punto
+      let progress = (viewportReference - rect.top) / sectionHeight * 1;
+
+      // Limitar entre 0 y 1
+      progress = Math.min(Math.max(progress, 0), 1);
+
+      setProgress(progress);
+
+      // Actualizar paso activo
+      const newActiveStep = Math.floor(progress * steps.length);
+      setActiveStep(Math.min(Math.max(0, newActiveStep), steps.length - 1));
+    }
+  };
+
+  window.addEventListener('scroll', handleScroll);
+  handleScroll();
+
+  return () => window.removeEventListener('scroll', handleScroll);
+}, [steps.length]);
+
+
 
   return (
     <>
       <div className="gradient-divider"></div>
+      
       <section
         id="how-we-work"
         className="py-20 bg-gradient-to-b from-slate-800/50 to-background relative"
@@ -104,12 +139,12 @@ const HowWeWork = () => {
                 transform
                 md:-translate-x-1/2
                 h-full
-                w-0.5
+                w-1.5
                 bg-gradient-to-b from-slate-600 to-slate-600
-                rounded-full
+                rounded-md  
               "
             >
-              <div
+              {/* <div
                 className="w-full bg-gradient-to-b from-cyan-400 via-violet-500 to-emerald-400 rounded-full transition-all duration-1000 ease-out"
                 style={{
                   height: `${Math.min(
@@ -117,7 +152,17 @@ const HowWeWork = () => {
                     ((activeStep + 1) / steps.length) * 100
                   )}%`,
                 }}
-              ></div>
+              ></div> */}
+              <div
+  className="timeline-line-dot timeline-line-progress"
+                // className="timeline-line-progress"
+  style={{
+    // transform: `scaleY(${progress})`,
+    top: `${progress * 0.1}%`,
+    transform: `scaleY(${progress})`,
+  }}
+></div>
+
             </div>
 
             <div className="space-y-12">
@@ -141,7 +186,8 @@ const HowWeWork = () => {
                       }`}
                     >
                       {activeStep > index && (
-                        <CheckCircle className="h-4 w-4 text-cyan-400 mx-auto mt-1" />
+                        // <CheckCircle className="h-4 w-4 text-cyan-400 mx-auto mt-1" />
+                         <Check className="h-7 w-50 text-cyan-400" />
                       )}
                     </div>
                   </div>
@@ -199,7 +245,7 @@ const HowWeWork = () => {
                     }`}
                   >
                     {activeStep > index && (
-                      <CheckCircle className="h-4 w-4 text-cyan-400 animate-scale-in" />
+                      <CheckCircle className="mt-3 mb-2 h-6 w-6 text-cyan-400 animate-scale-in" />
                     )}
                   </div>
 
