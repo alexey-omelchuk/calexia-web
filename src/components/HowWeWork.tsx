@@ -185,7 +185,7 @@ useEffect(() => {
                           : 'border-slate-600'
                       }`}
                     >
-                      {activeStep > index && (
+                      {activeStep >= index && (
                         // <CheckCircle className="h-4 w-4 text-cyan-400 mx-auto mt-1" />
                          <Check className="h-7 w-50 text-cyan-400" />
                       )}
@@ -244,7 +244,7 @@ useEffect(() => {
                       activeStep >= index ? 'border-cyan-400 scale-125' : 'border-slate-600'
                     }`}
                   >
-                    {activeStep > index && (
+                    {activeStep >= index && (
                       <CheckCircle className="mt-3 mb-2 h-6 w-6 text-cyan-400 animate-scale-in" />
                     )}
                   </div>
