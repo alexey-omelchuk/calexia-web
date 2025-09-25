@@ -36,7 +36,9 @@ const Footer = () => {
             <div className="flex justify-center">
               <div className="flex space-x-4">
                 <a
-                  href="https://www.linkedin.com/company/calexiacorp"
+                //   href="https://www.linkedin.com/company/calexiacorp"
+                  href="https://www.linkedin.com/in/alexey-omelchuk/"
+
                   target="_blank"
                   className="w-10 h-10 bg-slate-800 border border-slate-700 rounded-lg flex items-center justify-center text-gray-300 hover:text-cyan-400 hover:border-cyan-400/50 transition-all duration-300 hover:scale-110"
                 >
@@ -57,13 +59,15 @@ const Footer = () => {
                 >
                   <FaTiktok className="h-5 w-5" />
                 </a>
-                <a
+                
+                {/* Youtube */}
+                {/* <a
                   href="https://www.youtube.com/@calex_IA"
                   target="_blank"
                   className="w-10 h-10 bg-slate-800 border border-slate-700 rounded-lg flex items-center justify-center text-gray-300 hover:text-cyan-400 hover:border-cyan-400/50 transition-all duration-300 hover:scale-110"
                 >
                   <Youtube className="h-5 w-5" />
-                </a>
+                </a> */}
               </div>
             </div>
 
