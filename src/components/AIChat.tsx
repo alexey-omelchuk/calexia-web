@@ -20,12 +20,12 @@ interface AIChatProps {
 
 const getOrCreateSessionId = (): string => {
   // Intentar obtener del sessionStorage primero
-  let sessionId = sessionStorage.getItem('chatSessionId');
+  let sessionId = localStorage.getItem('chatSessionId');
   
   if (!sessionId) {
     // Si no existe, crear uno nuevo único
     sessionId = `chat_${Date.now()}_${Math.random().toString(36).substring(2, 9)}`;
-    sessionStorage.setItem('chatSessionId', sessionId);
+    localStorage.setItem('chatSessionId', sessionId);
   }
   
   return sessionId;
