@@ -18,6 +18,19 @@ interface AIChatProps {
   onClose: () => void;
 }
 
+const getOrCreateSessionId = (): string => {
+  // Intentar obtener del sessionStorage primero
+  let sessionId = sessionStorage.getItem('chatSessionId');
+  
+  if (!sessionId) {
+    // Si no existe, crear uno nuevo único
+    sessionId = `chat_${Date.now()}_${Math.random().toString(36).substring(2, 9)}`;
+    sessionStorage.setItem('chatSessionId', sessionId);
+  }
+  
+  return sessionId;
+};
+
 const AIChat = ({ isOpen, onClose }: AIChatProps) => {
   const [isVisible, setIsVisible] = useState(false);
   const [messages, setMessages] = useState<Message[]>([
@@ -35,6 +48,7 @@ const AIChat = ({ isOpen, onClose }: AIChatProps) => {
 
   const N8N_WEBHOOK_URL = import.meta.env.VITE_N8N_WEBHOOK_URL ?? '';
 //   const N8N_WEBHOOK_URL = import.meta.env.N8N_WEBHOOK_URL ?? '';
+    const [sessionId] = useState(() => getOrCreateSessionId());
 
 
   useEffect(() => {
@@ -89,7 +103,7 @@ const AIChat = ({ isOpen, onClose }: AIChatProps) => {
     const payload = {
       body: [
         {
-          sessionId: userMessage.id,
+          sessionId: sessionId,
           action: 'sendMessage',
           chatInput: inputValue,
         },
